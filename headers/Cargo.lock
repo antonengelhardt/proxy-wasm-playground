@@ -47,9 +47,9 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "proxy-wasm"
-version = "0.2.6"
+version = "0.2.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4331b8d0676131358169680297e5c6b08bf64f30bbaf85ff69d21654ccf5413c"
+checksum = "e6d526ffaaa94f284a5ce34412ae33f3a626be2ca4c60fc8b3719e24ffd43a40"
 dependencies = [
  "hashbrown",
  "log",
